@@ -2,7 +2,7 @@
 <h1 align="center">TIAGO SOARES</h1>
 
 <h3 align="center">
-AI Engineering & Technology
+Inteligência Artificial & Tecnologia
 </h3>
 
 <p align="center">
@@ -10,7 +10,7 @@ Artificial Intelligence • Automation • Intelligent Systems
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ARKON-Engineering%20%26%20Technology-0066FF?style=for-the-badge&labelColor=101010"/>
+  <img src="https://img.shields.io/badge/ARKON-TECNOLOGIA%20%26%20INTELIG%C3%8ANCIA-0066FF?style=for-the-badge&labelColor=101010"/>
 </p>
 
 ---
@@ -19,7 +19,7 @@ Artificial Intelligence • Automation • Intelligent Systems
 
 AI Engineering student at DascIA, focused on developing intelligent systems and applying artificial intelligence to real-world business challenges.
 
-Building ARKON, a technology initiative focused on AI engineering, automation, software and integrations.
+Construindo a ARKON | Tecnologia & Inteligência, uma iniciativa tecnológica focada no desenvolvimento de agentes de IA, automações, sistemas e integrações.
 
 ## Current Focus
 
@@ -61,5 +61,5 @@ Technical studies, practical experiments and projects developed throughout my AI
 </p>
 
 <p align="center">
-  ARKON | Engineering & Technology
+  ARKON | Tecnologia & Inteligência
 </p>
